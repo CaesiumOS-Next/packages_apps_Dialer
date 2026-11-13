@@ -21,6 +21,8 @@ import android.os.Trace;
 
 import androidx.annotation.NonNull;
 
+import com.google.android.material.color.DynamicColors;
+
 import com.android.dialer.inject.HasRootComponent;
 import com.android.dialer.notification.NotificationChannelManager;
 
@@ -33,6 +35,7 @@ public abstract class DialerApplication extends Application implements HasRootCo
   public void onCreate() {
     Trace.beginSection("DialerApplication.onCreate");
     super.onCreate();
+    DynamicColors.applyToActivitiesIfAvailable(this);
     NotificationChannelManager.initChannels(this);
     Trace.endSection();
   }
