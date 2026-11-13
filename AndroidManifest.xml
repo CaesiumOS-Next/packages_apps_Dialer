@@ -98,8 +98,6 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_PHONE_CALL" />
 
-    <uses-permission android:name="lineageos.permission.WRITE_SETTINGS" />
-
     <!-- This is used for querying Cequint caller id. -->
     <uses-permission android:name="com.cequint.ecid.CALLER_ID_LOOKUP" />
 
@@ -280,20 +278,6 @@
             android:authorities="com.android.dialer.annotatedcalllog"
             android:exported="false"
             android:multiprocess="false" />
-
-        <activity
-            android:name="com.android.dialer.helplines.HelplineActivity"
-            android:autoRemoveFromRecents="true"
-            android:excludeFromRecents="true"
-            android:exported="true"
-            android:label="@string/helplines_name"
-            android:theme="@style/Dialer.ThemeBase.ActionBar">
-            <intent-filter>
-                <action android:name="android.intent.action.VIEW" />
-                <category android:name="android.intent.category.DEFAULT" />
-                <data android:scheme="header" />
-            </intent-filter>
-        </activity>
 
         <!-- Service to update a contact -->
         <service
